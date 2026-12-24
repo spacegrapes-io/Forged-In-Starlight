@@ -7,6 +7,9 @@
 <meta name="theme-color" content="#04030b">
 <title>Lucky Star & Joy — Forged in Starlight</title>
 <meta name="description" content="A story, forged in starlight.">
+<meta name="author" content="Kassius Jewar-Tessier">
+<meta name="copyright" content="© 2026 Kassius Jewar-Tessier. All rights reserved.">
+<link rel="canonical" href="https://spacegrapes-io.github.io/Forged-In-Starlight/">
 <style>html,body{background:#04030b;color-scheme:dark}</style>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Forged in Starlight">
@@ -22,6 +25,7 @@
 <meta name="twitter:title" content="Lucky Star &amp; Joy">
 <meta name="twitter:description" content="A story, forged in starlight.">
 <meta name="twitter:image" content="https://spacegrapes-io.github.io/Forged-In-Starlight/og.png">
+<meta name="twitter:image:alt" content="Lucky Star and Joy, a story forged in starlight">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
@@ -240,6 +244,7 @@
   .glow-purple { color: var(--purple); text-shadow: 0 0 18px rgba(196, 155, 255, .6); }
   h2.infinity { letter-spacing: .14em; }
   h2.infinity .glow-blue {
+    margin-right: -.14em;
     text-shadow: 0 0 16px rgba(111, 182, 255, .75), 0 0 38px rgba(111, 182, 255, .35);
   }
   h2.infinity .glow-purple {
@@ -762,6 +767,15 @@
     color: var(--gold);
     margin-top: 2rem;
   }
+  .copyright {
+    font-family: "Cinzel", serif;
+    letter-spacing: .12em;
+    font-size: .72rem;
+    line-height: 1.7;
+    color: var(--dim);
+    margin-top: 2.4rem;
+    max-width: 28rem;
+  }
   .star-mark {
     font-size: 1.6rem;
     color: var(--gold);
@@ -798,6 +812,12 @@
     }
     .scene.final {
       padding-bottom: calc(12svh + env(safe-area-inset-bottom));
+    }
+    .copyright {
+      letter-spacing: .06em;
+      font-size: .64rem;
+      margin-top: 2rem;
+      padding: 0 .4rem;
     }
     .scene {
       padding: 10svh 1.35rem 12svh;
@@ -1021,6 +1041,7 @@
     <p class="star-mark reveal">✦</p>
     <p class="reveal quiet">The rest of the story is still being written.</p>
     <p class="signature reveal">— KASSIUS</p>
+    <footer class="copyright reveal">© 2026 Kassius Jewar-Tessier. All rights reserved.</footer>
   </section>
 
 </main>
