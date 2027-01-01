@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spacegrapes-io.github.io/Forged-In-Starlight/sitemap.xml
